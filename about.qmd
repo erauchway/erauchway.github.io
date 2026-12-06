@@ -1,6 +1,5 @@
 ---
 title: "About"
-image: P1010601.JPG
 # about:
 #  template: jolla
   

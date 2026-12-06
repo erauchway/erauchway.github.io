@@ -8,6 +8,9 @@ website:
   title: "a necessitous blog"
   site-url: https://erauchway.github.io
   description: "A blog about the era of the Roosevelt administration, 1933--1945"
+  open-graph:
+    image: /og-default.jpg
+    image-alt: "A Hawaiian red-crested cardinal (which is actually a tanager); photo by Eric Rauchway."
   navbar:
     right:
       - about.qmd
