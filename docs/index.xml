@@ -9,8 +9,39 @@
 <link>https://erauchway.github.io/</link>
 <atom:link href="https://erauchway.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog about the era of the Roosevelt administration, 1933--1945</description>
-<generator>quarto-1.9.38</generator>
-<lastBuildDate>Thu, 10 Sep 2026 07:00:00 GMT</lastBuildDate>
+<generator>quarto-1.9.36</generator>
+<lastBuildDate>Sun, 06 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Notes on Robert Bork and the Saturday Night Massacre</title>
+  <dc:creator>Eric Rauchway</dc:creator>
+  <link>https://erauchway.github.io/posts/2026-12-06_bork/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>According to Robert Bork himself, Richard Nixon offered Bork a Supreme Court seat as a reward for firing special prosecutor Archibald Cox. Bork himself later <a href="https://www.wral.com/archive/16875544/">wrote,</a> “I hadn’t the courage to tell him that I didn’t think he could get anyone confirmed to the Supreme Court, and particularly not the person who fired Cox.” Bork’s <em>own understanding</em> of his actions was that “the person who fired Cox” would be widely considered ineligible for the Supreme Court. I share that view: I think the person who fired Cox should be considered ineligible for the Supreme Court. Bork did what his superior officials, attorney general Elliott Richardson and deputy attorney general William Ruckelshaus, refused to do.</p>
+<p>People will often say in Bork’s defense that Richardson and Ruckelshaus told Bork to do Nixon’s bidding, that they were acting solely for limited, specific reasons that constrained them—they had both agreed to specific language when appointing Cox; Bork hadn’t, so was free to cooperate.</p>
+<p>Ruchelshaus, though, did not see it that way. When Al Haig asked Ruckelshaus to fire Cox, Ruckelshaus did not cite his personal agreement as his basic <a href="https://web.archive.org/web/20150328220330/http://crosscut.com/2012/12/best-2012-bill-ruckelshaus-watergate-and-me/">reason for declining.</a> “I believed the President was fundamentally wrong in proceeding against Cox. I, therefore, would have to refuse.” It’s this fundamental wrongness, to which Ruckelshaus referred on several occasions, that was the sticking point. It was, he said, “a matter of conscience, a fundamental disagreement, and my disagreement was fundamental.”</p>
+<p>It’s in that light that we should consider Ruckelshaus’s description of how Richardson and Ruckelshaus urged Bork to comply: “Both Richardson and I had urged Bork to comply if his conscience would permit.” Ruckelshaus reminds us that his own conscience didn’t permit him to fire Cox, and he finds Bork a bit wanting for having such a permissive conscience—which Ruckelshaus makes even clearer when he goes on to say, “Bork indicated to us that he believed the President had the power to fire Cox and he was simply the instrument of the exercise of that power.” Ruckelshaus disagreed on both counts: he thought the president fundamentally wrong in seeking to fire Cox, and also, he declined to view himself as a mere instrument of power, but understood himself as a man burdened with a conscience and principles, as well as a public charge to carry out his office.</p>
+<p>Further as to Bork’s own state of mind: he worried that carrying out the president’s order would make him “appear to be an apparatchik.” Accordingly, he initially suggested to his colleagues that he fire Cox, and then resign sometime later. Bork referred to this as a “murder-suicide” plan, Michael Konciewicz tells us. Here, we have Bork saying he knew it would be widely seen as wrong to fire Cox, but he did it anyway.<span class="citation" data-cites="konciewiczThey2018"><sup>1</sup></span></p>
+<p>It seems to me plain that Bork did something which Ruckelshaus regarded as fundamentally undoable for someone with principles, and which Bork himself knew would be widely seen as wrong.</p>
+<p>Interference with Cox’s office was one of the items listed by the House Judiciary Committee in the articles of impeachment that outlined Nixon’s plan for obstructing a criminal investigation. Bork was—as a matter merely of fact—an agent of that obstruction. It seems to me not merely worthy of mention, but vital to consider, in assessing his career and his qualification for a seat on the Supreme Court.</p>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Michael Konciewicz, <em>They Said No to Nixon: Republicans Who Stood Up to the President’s Abuses of Power</em> (University of California Press, 2018), 164.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Politics</category>
+  <guid>https://erauchway.github.io/posts/2026-12-06_bork/</guid>
+  <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Roosevelt’s political style</title>
   <dc:creator>Eric Rauchway</dc:creator>
@@ -706,51 +737,6 @@
   <category>Isolationists</category>
   <guid>https://erauchway.github.io/posts/USgrant/usgrant.html</guid>
   <pubDate>Sun, 24 Aug 2025 07:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Beginning a Planned Program</title>
-  <dc:creator>Eric Rauchway</dc:creator>
-  <link>https://erauchway.github.io/posts/concepts_plan/concepts.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>On April 7, 1932, while campaigning for the Democratic presidential nomination, Governor Franklin D. Roosevelt gave a radio speech laying out “a few essentials, a beginning, in fact, of a planned program” of economic recovery; what you might call the basic concepts of a plan.</p>
-<p>First, he said, the plan needed to run “bottom to top and not from top to bottom”—in contrast to the recently created Reconstruction Finance Corporation, which put some billions of dollars “at the disposal of the big banks, the railroads and the corporations of the nation.”</p>
-<p>He said that even a large emergency public works program “would be only a stopgap,” and said that really what the nation needed was a “cure.”</p>
-<p>He then sketched three basic ideas: pushing up the prices of farm commodities “to restore purchasing power to the farming half of the country”; protection for homeowners from foreclosure by protecting the smaller banks and lending companies; lowering tariffs “on the basis of a reciprocal exchange” with other countries.</p>
-<p>He said these would be “only a part of ten or a dozen vital factors.” But that “temporary relief from the top down” would not suffice; the nation needed “permanent relief from the bottom up.”<span class="citation" data-cites="rooseveltAlbany1932-04-08"><sup>1</sup></span></p>
-<p>The <em>New York Times</em> editorial board were shocked at this “demagogic claptrap.” The Reconstruction Finance Corporation was “conceived by the best financial and business brains of this country.” As for the smaller banks, “the closing of these little local banks has been stayed and almost stopped.” It had not, of course, been stopped on what the governor would have called a “permanent” basis and would resume and accelerate later in the summer.<span class="citation" data-cites="BottomManApril"><sup>2</sup></span></p>
-<p>Roosevelt enjoyed “the howl from the New York Times and other leading papers,”<span class="citation" data-cites="roosevelt1932-04-12"><sup>3</sup></span> as he wrote to Josephus Daniels, who had been his boss in the Navy Department. For his part, Daniels said, “you hit the bullseye”:</p>
-<blockquote class="blockquote">
-<p>We cannot win by letting the folks think the Republican party is 51% bad and we are only 49% bad. Some of our folks in Washington have thought if we acted not quite as subservient to the big interests as the Republicans we could win. You have shown that we must have a definite policy and that prosperity cannot be invoked by incantations and lending money to people who do not use it to start the wheels of industry.<span class="citation" data-cites="daniels1932-04-09"><sup>4</sup></span></p>
-</blockquote>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://erauchway.github.io/posts/concepts_plan/daniels.jpg" class="img-fluid figure-img"></p>
-<figcaption>Franklin Roosevelt and Josephus Daniels in 1940. FDRL</figcaption>
-</figure>
-</div>
-<p>Roosevelt would come to emphasize a large program of public works more, later in the campaign; at one point he would say that his proposed reforestation program alone—the idea that became the Civilian Conservation Corps—might employ a million workers.<span class="citation" data-cites="rooseveltChicago1932-07-02"><sup>5</sup></span> And he would continue to campaign on the ideas of propping up farm prices, lowering tariffs, and protecting the smaller lenders and borrowers.</p>
-
-
-
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p>Franklin D. Roosevelt, <span>“Albany, NY - Radio Speech,”</span> April 8, 1932, Master Speech File, FDRL.↩︎</p></li>
-<li id="fn2"><p><span>“The <span>‘Bottom’</span> Man,”</span> <em>New York Times</em>, April 9, 1932.↩︎</p></li>
-<li id="fn3"><p>Franklin D. Roosevelt to Josephus Daniels, April 12, 1932, fldr <span>“Daniels, Josephus, 1932,”</span> box 19, series 1, FDR Governorship Papers, FDRL.↩︎</p></li>
-<li id="fn4"><p>Josephus Daniels to Franklin D. Roosevelt, April 9, 1932, fldr <span>“Daniels, Josephus, 1932,”</span> box 19, series 1, FDR Governorship Papers, FDRL.↩︎</p></li>
-<li id="fn5"><p>@ Franklin D. Roosevelt, <span>“Chicago, IL - Acceptance Speech for Presidential Nomination,”</span> July 2, 1932, Master Speech File, FDRL.↩︎</p></li>
-</ol>
-</section></div> ]]></description>
-  <category>New Deal</category>
-  <guid>https://erauchway.github.io/posts/concepts_plan/concepts.html</guid>
-  <pubDate>Sat, 09 Aug 2025 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
